@@ -1,0 +1,37 @@
+# Local development configuration and secrets
+.env
+.env.*
+!.env.example
+**/appsettings.Development.json
+**/appsettings.*.local.json
+**/secrets.json
+
+# User-specific IDE and editor state
+.vs/
+.idea/
+.vscode/settings.json
+.vscode/*.code-workspace
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# .NET build and test output
+**/bin/
+**/obj/
+**/TestResults/
+.dotnet-home/
+
+# Node, Angular, and test output
+**/node_modules/
+**/dist/
+**/.angular/
+**/coverage/
+
+# Local logs and temporary files
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.temp

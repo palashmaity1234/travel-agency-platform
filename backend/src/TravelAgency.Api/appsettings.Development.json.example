@@ -1,0 +1,11 @@
+{
+  "ConnectionStrings": {
+    "TravelAgency": "Host=localhost;Port=5432;Database=travel_agency_dev"
+  },
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  }
+}

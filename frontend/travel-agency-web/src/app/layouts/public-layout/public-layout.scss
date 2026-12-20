@@ -1,0 +1,10 @@
+:host { min-height: 100vh; display: flex; flex-direction: column; }
+.site-header { min-height: 4.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0 clamp(1rem, 5vw, 5rem); background: #fff; box-shadow: 0 2px 16px rgb(23 59 87 / 8%); }
+.brand { color: #073f83; font: 700 1.35rem Georgia, serif; text-decoration: none; }
+.brand span { color: #173b57; }
+nav { display: flex; gap: 1.25rem; }
+nav a { color: #173b57; text-decoration: none; }
+nav a:hover { color: #073f83; }
+main { flex: 1; }
+.site-footer { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.25rem clamp(1rem, 5vw, 5rem); color: #fff; background: #173b57; }
+@media (max-width: 480px) { .site-header { flex-wrap: wrap; padding-block: 1rem; } .site-footer { align-items: flex-start; flex-direction: column; } }
